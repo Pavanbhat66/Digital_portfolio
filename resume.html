@@ -4,45 +4,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Website | Pavan Bhat</title>
+    <title>My Resume | Pavan Bhat</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <h2>Welcome to My Personal Website</h2>
+    <h2 class="logo">Pavan Bhat</h2>
     <nav>
-        <a class="active" href="index.html">Home</a>
+        <a href="index.html">Home</a>
         <a href="resume.html">Resume</a>
         <a href="biodata.html">Bio-data</a>
     </nav>
 </header>
 
-<main class="home-container">
-    <section class="profile-card">
-        <div class="profile-circle">PB</div>
-        <h1>Hello, I'm <span>Pavan Bhat</span></h1>
-        <p>I'm a Computer Science student interested in Java, web technologies and software projects.</p>
+<main class="document-container">
+    <div class="resume-sheet">
 
-        <button id="showMore" type="button">Show More</button>
-
-        <div id="extraInfo">
-            <p>I study B.E. CSE at Canara Engineering College, Mangalore.</p>
-            <a href="https://github.com/Pavanbhat66" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/in/pavanbhat66/" target="_blank">LinkedIn</a>
+        <div class="resume-heading">
+            <h1>Pavan Bhat</h1>
+            <p>B.E. Computer Science and Engineering Student</p>
+            <p>Canara Engineering College, Mangalore</p>
+            <p>
+                <a href="https://github.com/Pavanbhat66" target="_blank">GitHub</a> |
+                <a href="https://www.linkedin.com/in/pavanbhat66/" target="_blank">LinkedIn</a>
+            </p>
         </div>
-    </section>
+
+        <section class="resume-section">
+            <h2>Career Objective</h2>
+            <p>
+                Motivated Computer Science student interested in software development
+                and backend technologies. Looking for opportunities to improve my
+                technical skills and gain practical experience.
+            </p>
+        </section>
+
+        <section class="resume-section">
+            <h2>Education</h2>
+            <h3>B.E. Computer Science and Engineering</h3>
+            <p>Canara Engineering College, Mangalore</p>
+            <p>2024 – 2028</p>
+        </section>
+
+        <section class="resume-section">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><strong>Programming:</strong> Java, C, Python</li>
+                <li><strong>Web Technologies:</strong> HTML, CSS, JavaScript, React</li>
+                <li><strong>Backend:</strong> Node.js, Express.js, Spring Boot</li>
+                <li><strong>Database:</strong> SQL, MongoDB</li>
+                <li><strong>Tools:</strong> Git, GitHub, VS Code</li>
+            </ul>
+        </section>
+
+        <section class="resume-section">
+            <h2>Experience</h2>
+            <h3>Java Full Stack Intern</h3>
+            <p>Rabtech Academy</p>
+            <ul>
+                <li>Gained practical exposure to Java full-stack development.</li>
+                <li>Worked on programming concepts and web development technologies.</li>
+            </ul>
+        </section>
+
+        <section class="resume-section">
+            <h2>Projects</h2>
+
+            <h3>Recipe Book Web Application</h3>
+            <p>
+                Developed a web application using HTML, CSS and JavaScript
+                to display and organize recipes.
+            </p>
+
+            <h3>AUXILIUM – Accessible Navigation System</h3>
+            <p>
+                Worked on an accessible navigation system designed to help users
+                find suitable routes using React, Node.js, Express and Firebase.
+            </p>
+        </section>
+
+        <section class="resume-section">
+            <h2>Interests</h2>
+            <ul>
+                <li>Backend Development</li>
+                <li>Java Programming</li>
+                <li>Learning New Technologies</li>
+                <li>Web Development</li>
+            </ul>
+        </section>
+
+    </div>
 </main>
 
 <footer>
-    <p>© <span id="year"></span> Pavan Bhat</p>
+    <p>© <span id="year"></span> Pavan Bhat | Resume</p>
 </footer>
 
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="script.js"></script>
+
 </body>
 </html>
-
-
-
-
